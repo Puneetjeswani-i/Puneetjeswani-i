@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Puneet%20Jeswani&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20AI%20Engineer%20%E2%80%A2%20Payments%20%E2%80%A2%20Fraud%20Detection&descSize=18&descAlignY=58" alt="Puneet Jeswani, Backend & AI Engineer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Puneet%20Jeswani&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Backend%20and%20AI%20Engineer%20%E2%80%A2%20Payments%20%E2%80%A2%20Fraud%20Detection&descSize=18&descAlignY=58" alt="Puneet Jeswani, Backend & AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
